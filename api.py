@@ -91,7 +91,7 @@ PAGE = """<!DOCTYPE html>
 <body>
 <main>
   <h1>Salary Predictor</h1>
-  <p class="hint">Estimates a developer's yearly salary from years of work experience.</p>
+  <p class="hint">Estimates a Software developer's yearly salary from years of work experience.</p>
   <form method="get" action="/">
     <label for="work_exp">Years of work experience</label>
     <input id="work_exp" name="work_exp" type="number" min="0" max="59.9" step="0.1"

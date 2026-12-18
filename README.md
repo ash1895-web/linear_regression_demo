@@ -4,6 +4,12 @@ A small linear regression project that predicts a developer's yearly salary from
 
 `SalaryPredictor.py` reads the survey results, keeps the rows with a plausible salary and work experience, fits a scikit-learn `LinearRegression` model, and saves it to `salary_model.pkl`.
 
+## Live demo
+
+**https://linear-regression-demo-bibc.onrender.com**
+
+The app may take more than a minute to load if the server is waking up from sleep.
+
 ## Prerequisites
 
 - Python 3 (the project was built with Python 3.14)
