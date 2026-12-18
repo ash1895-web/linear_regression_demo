@@ -60,6 +60,7 @@ PAGE = """<!DOCTYPE html>
   }}
   h1 {{ font-size: 1.4rem; margin: 0 0 0.25rem; }}
   p.hint {{ margin: 0 0 1.5rem; opacity: 0.7; font-size: 0.9rem; }}
+  p.hint a {{ color: inherit; }}
   label {{ display: block; font-size: 0.9rem; margin-bottom: 0.4rem; }}
   input, button {{
     font: inherit;
@@ -91,7 +92,9 @@ PAGE = """<!DOCTYPE html>
 <body>
 <main>
   <h1>Salary Predictor</h1>
-  <p class="hint">Estimates a Software developer's yearly salary from years of work experience.</p>
+  <p class="hint">Estimates a Software developer's yearly salary from years of work experience.
+    The prediction is made with a linear regression model, trained on data from the
+    <a href="https://survey.stackoverflow.co/">Stack Overflow Developer Survey</a>.</p>
   <form method="get" action="/">
     <label for="work_exp">Years of work experience</label>
     <input id="work_exp" name="work_exp" type="number" min="0" max="59.9" step="0.1"
